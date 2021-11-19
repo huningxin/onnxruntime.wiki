@@ -12,6 +12,7 @@ git clone --recursive https://github.com/huningxin/onnxruntime
 cd onnxruntime
 .\build.bat --config RelWithDebInfo --parallel --use_webnn --webnn_native_path=<path_to_webnn_native_out>
 ```
+Note: please use '/' separator instead of '\\' for `path_to_webnn_native_out`
 
 You can also build other EPs together, e.g. [DirectML EP](https://onnxruntime.ai/docs/build/eps.html#directml)
 
