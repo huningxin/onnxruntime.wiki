@@ -49,5 +49,5 @@ git checkout -b webnn_2.0.26 origin/webnn_2.0.26
 
 Enable WebNN EP by appending `--use_webnn`. e.g.
 ```shell
-./build.sh --config Release --build_dir=build_wasm --build_wasm --skip_tests --disable_wasm_exception_catching --disable_rtti --parallel --use_webnn
+./build.sh --config Release --build_dir=build_wasm --build_wasm --use_webnn --skip_tests --disable_wasm_exception_catching --disable_rtti --parallel
 ```
