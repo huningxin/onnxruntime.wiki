@@ -36,7 +36,7 @@ Use `-e dml` to test DirectML EP.
 
 ## Build WebNN EP for ONNXRuntime Web
 
-Follow [ONNXRuntime Web Build instructions](https://github.com/microsoft/onnxruntime/blob/master/js/README.md#build-2).
+Follow [ONNXRuntime Web Build instructions](https://github.com/microsoft/onnxruntime/blob/master/js/README.md#build-2) to build the original wasm build. This step ensure the dependencies such as emsdk to be installed.
 
 Use the custom emscripten with WebNN support
 ```shell
@@ -45,6 +45,7 @@ mv emscripten emscripten_backup
 git clone https://github.com/huningxin/emscripten.git
 cd emscripten
 git checkout -b webnn_2.0.26 origin/webnn_2.0.26
+npm install
 ```
 
 Enable WebNN EP by appending `--use_webnn`. e.g.
