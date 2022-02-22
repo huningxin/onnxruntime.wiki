@@ -5,8 +5,12 @@ Follow [Build ONNX Runtime for inferencing
 
 The preview of WebNN EP is hosted at https://github.com/huningxin/onnxruntime/tree/webnn_ep
 
-The build instructions:
+Before building WebNN EP, add path of WebNN native out to the env's PATH:
+```
+set PATH=<path_to_webnn_native_out>;%PATH%
+```
 
+The build instructions:
 ```shell
 git clone --recursive https://github.com/huningxin/onnxruntime
 cd onnxruntime
